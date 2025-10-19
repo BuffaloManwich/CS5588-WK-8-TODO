@@ -1,0 +1,17 @@
+{
+  "timestamp": 1760906317,
+  "track": "C",
+  "route": "voice",
+  "row": {
+    "run_id": 1760906317,
+    "route": "voice",
+    "input_file": "/home/manny-buff/projects/capstone/week8-hw/audio_inputs/Jim Tucker - Pt1, Children Who Remember Past Lives.mp3",
+    "duration_s": 833.155,
+    "device": "cuda",
+    "model": "base",
+    "transcribe_s": 8.125,
+    "language": "en",
+    "reply_chars": 11897,
+    "reply_mp3": "/home/manny-buff/projects/capstone/week8-hw/audio_outputs/reply_router_jim_tucker_-_pt1_children_who_remember_past_lives_1760906317.mp3"
+  }
+}

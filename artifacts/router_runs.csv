@@ -1,0 +1,3 @@
+run_id,route,dataset,plot_type,x,y,agg,bins,image_path
+1760905875,plot,/home/manny-buff/projects/capstone/week8-hw/data/transcript_summary.csv,bar,source,,count,,/home/manny-buff/projects/capstone/week8-hw/visual_outputs/bar_1760905875.png
+1760906317,voice,"/home/manny-buff/projects/capstone/week8-hw/audio_inputs/Jim Tucker - Pt1, Children Who Remember Past Lives.mp3",833.155,cuda,base,8.125,en,11897,/home/manny-buff/projects/capstone/week8-hw/audio_outputs/reply_router_jim_tucker_-_pt1_children_who_remember_past_lives_1760906317.mp3

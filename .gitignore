@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data/artifacts that can get large (keep curated subsets only)
+audio_inputs/
+# Keep generated audio outputs out by default; uncomment if you want to track a few examples only
+# audio_outputs/
+# If you want to keep a couple example mp3s, run: git add -f audio_outputs/example.mp3
+
+# Logs & caches
+*.log
+*.tmp
+.cache/
+outputs/

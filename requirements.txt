@@ -1,0 +1,16 @@
+# ---- Core for Week 8 (pin tightly later after notebooks settle) ----
+SpeechRecognition>=3.10,<3.11
+gTTS>=2.5,<2.6
+pandas>=2.2,<2.3
+matplotlib>=3.8,<3.10
+streamlit>=1.36,<1.40
+
+# ---- Whisper (optional but recommended for STT) ----
+# Requires PyTorch; enable if using openai-whisper locally.
+# openai-whisper>=20231117
+# torch==2.3.1  # CPU-only pin like HF Space (adjust if using CUDA locally)
+
+# ---- LLM / RAG (reuse from Week 6/7 as needed) ----
+# transformers
+# sentence-transformers
+# huggingface_hub

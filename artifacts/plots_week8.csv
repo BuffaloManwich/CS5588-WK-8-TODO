@@ -1,0 +1,3 @@
+run_id,track,dataset,rows,cols,plot_type,x,y,agg,bins,image_path,notes
+1760905350,B,transcripts_json,6,6,bar,whisper_model,transcribe_seconds,mean,,/home/manny-buff/projects/capstone/week8-hw/visual_outputs/bar_mean_stt_by_model_1760905350.png,Bar mean STT time by model (from transcript JSON)
+1760905424,B,transcripts_json,6,6,bar,whisper_model,transcribe_seconds,mean,,/home/manny-buff/projects/capstone/week8-hw/visual_outputs/bar_mean_stt_by_model_1760905424.png,Bar mean STT time by model (from transcript JSON)
